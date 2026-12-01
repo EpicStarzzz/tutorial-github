@@ -1,5 +1,5 @@
 # Daftar Kontributor Hands-On GitHub DDP1
-# Format: Nama - NPM - Pesan singkat
+# Format: Fuad Bawazir - 2606806433 - halooo
 # Contoh: Budi Santoso - 2406123456 - Halo GitHub!
 
 Adjie Rizqi Lesmana - 2606806244 - Hidup Jokowi!
